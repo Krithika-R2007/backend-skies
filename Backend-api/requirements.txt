@@ -12,3 +12,4 @@ astropy
 astroquery
 healpy
 redis
+greenlet
