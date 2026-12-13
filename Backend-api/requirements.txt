@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pydantic
+pydantic-settings
+httpx
+numpy
+scipy
+pillow
+astropy
+astroquery
+healpy
+redis
